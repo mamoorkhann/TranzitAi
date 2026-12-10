@@ -7,6 +7,8 @@ Tranzit AI Team
 2. Wajid Ullah Roll No. 220988
 3. Ishaq Ahmad Roll No. 220997
 
+Submitted to the Department of Computer Science,  University of Peshawar.
+
 DATABASE_URL=
 
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
