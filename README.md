@@ -1,6 +1,12 @@
-### Make sure to create a `.env` file with following variables -
+### Make sure to create a `.env` file with the following variables -
 
 ```
+Tranzit AI Team
+
+1. Mamoor Khan Roll NO. 220989
+2. Wajid Ullah Roll No. 220988
+3. Ishaq Ahmad Roll No. 220997
+
 DATABASE_URL=
 
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
